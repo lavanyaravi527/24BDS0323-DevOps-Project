@@ -1,3 +1,15 @@
+
+// =============================================================================
+// TechNova 2026 — Jenkins CI/CD pipeline
+//
+// Stages: checkout -> docker build -> (optional) docker push -> deploy to k8s
+// -> smoke test. Designed for a simple DevOps-assignment Jenkins setup
+// running on an agent that has docker + kubectl available on its PATH.
+//
+// Configure a GitHub webhook (or poll SCM) on this repo so every push
+// triggers a build automatically.
+// =============================================================================
+
 pipeline {
     agent any
 
